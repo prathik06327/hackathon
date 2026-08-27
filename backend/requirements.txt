@@ -1,4 +1,7 @@
-fastapi==0.115.0
-uvicorn[standard]==0.30.6
-pydantic==2.9.2
-python-dotenv==1.0.1
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.6
+pydantic>=2.9.2
+python-dotenv>=1.0.1
+networkx>=3.3
+reportlab>=4.0
+python-multipart>=0.0.9

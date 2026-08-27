@@ -1,0 +1,187 @@
+{
+  "_comment": "FICTIONAL CVE identifiers. These IDs are invented for demo purposes and do NOT correspond to real published advisories. Do not use this file for actual vulnerability management.",
+  "default_likelihood": 0.35,
+  "cves": {
+    "CVE-2020-39412": {
+      "description": "Default vendor credentials on HMI web console",
+      "category": "default_credentials",
+      "likelihood": 0.9,
+      "cvss": 9.8
+    },
+    "CVE-2024-13390": {
+      "description": "Undocumented vendor remote-support account on control gateway",
+      "category": "default_credentials",
+      "likelihood": 0.85,
+      "cvss": 9.8
+    },
+    "CVE-2021-48801": {
+      "description": "VNC service exposed with authentication disabled",
+      "category": "remote_access",
+      "likelihood": 0.85,
+      "cvss": 9.8
+    },
+    "CVE-2020-51893": {
+      "description": "Telnet enabled on serial-to-ethernet gateway",
+      "category": "remote_access",
+      "likelihood": 0.8,
+      "cvss": 9.1
+    },
+    "CVE-2023-51204": {
+      "description": "Hardcoded service account in historian collector",
+      "category": "default_credentials",
+      "likelihood": 0.8,
+      "cvss": 9.1
+    },
+    "CVE-2022-38940": {
+      "description": "Corporate VPN appliance authentication bypass",
+      "category": "network_device",
+      "likelihood": 0.8,
+      "cvss": 9.8
+    },
+    "CVE-2022-47318": {
+      "description": "RDP exposed to untrusted network with NLA disabled",
+      "category": "remote_access",
+      "likelihood": 0.75,
+      "cvss": 8.8
+    },
+    "CVE-2024-45118": {
+      "description": "Mail server pre-authentication remote code execution",
+      "category": "os_patch",
+      "likelihood": 0.75,
+      "cvss": 9.8
+    },
+    "CVE-2019-42117": {
+      "description": "Unauthenticated Modbus write to holding registers",
+      "category": "protocol",
+      "likelihood": 0.7,
+      "cvss": 9.8
+    },
+    "CVE-2020-28744": {
+      "description": "SMBv1 enabled, pre-authentication remote code execution",
+      "category": "os_patch",
+      "likelihood": 0.7,
+      "cvss": 9.8
+    },
+    "CVE-2023-29940": {
+      "description": "HMI project upload accepted without authentication",
+      "category": "web_hmi",
+      "likelihood": 0.7,
+      "cvss": 8.6
+    },
+    "CVE-2019-47225": {
+      "description": "Anonymous FTP access to historian archive share",
+      "category": "historian",
+      "likelihood": 0.65,
+      "cvss": 7.5
+    },
+    "CVE-2022-44903": {
+      "description": "PLC accepts unsigned control logic download",
+      "category": "plc_firmware",
+      "likelihood": 0.65,
+      "cvss": 9.8
+    },
+    "CVE-2021-39557": {
+      "description": "Historian web API SQL injection leading to code execution",
+      "category": "historian",
+      "likelihood": 0.6,
+      "cvss": 9.8
+    },
+    "CVE-2024-21883": {
+      "description": "Web HMI path traversal exposes configuration files",
+      "category": "web_hmi",
+      "likelihood": 0.6,
+      "cvss": 7.5
+    },
+    "CVE-2019-38025": {
+      "description": "Outdated OS kernel local privilege escalation",
+      "category": "os_patch",
+      "likelihood": 0.6,
+      "cvss": 7.8
+    },
+    "CVE-2022-19008": {
+      "description": "SNMP v1 enabled with default public community string",
+      "category": "network_device",
+      "likelihood": 0.6,
+      "cvss": 7.5
+    },
+    "CVE-2022-50118": {
+      "description": "Unpatched application server bundled with historian",
+      "category": "historian",
+      "likelihood": 0.55,
+      "cvss": 8.1
+    },
+    "CVE-2023-33871": {
+      "description": "Engineering workstation project file unsafe deserialization",
+      "category": "engineering_software",
+      "likelihood": 0.55,
+      "cvss": 8.8
+    },
+    "CVE-2020-60355": {
+      "description": "Print spooler local privilege escalation on workstation",
+      "category": "os_patch",
+      "likelihood": 0.55,
+      "cvss": 7.8
+    },
+    "CVE-2022-31654": {
+      "description": "DNP3 protocol stack buffer overflow",
+      "category": "protocol",
+      "likelihood": 0.5,
+      "cvss": 9.8
+    },
+    "CVE-2021-33814": {
+      "description": "Engineering software fetches updates over cleartext HTTP",
+      "category": "engineering_software",
+      "likelihood": 0.5,
+      "cvss": 5.9
+    },
+    "CVE-2024-30277": {
+      "description": "TFTP configuration disclosure on plant switch",
+      "category": "network_device",
+      "likelihood": 0.5,
+      "cvss": 5.3
+    },
+    "CVE-2021-25610": {
+      "description": "OPC UA server performs improper certificate validation",
+      "category": "protocol",
+      "likelihood": 0.45,
+      "cvss": 7.4
+    },
+    "CVE-2023-60421": {
+      "description": "Field device firmware lacks integrity verification",
+      "category": "plc_firmware",
+      "likelihood": 0.45,
+      "cvss": 8.4
+    },
+    "CVE-2024-52209": {
+      "description": "Cloud connector leaks bearer token into debug logs",
+      "category": "engineering_software",
+      "likelihood": 0.45,
+      "cvss": 6.5
+    },
+    "CVE-2023-47702": {
+      "description": "Jump host SSH offers weak key exchange algorithms",
+      "category": "remote_access",
+      "likelihood": 0.4,
+      "cvss": 5.3
+    },
+    "CVE-2023-12660": {
+      "description": "Safety controller accepts unauthenticated stop command",
+      "category": "plc_firmware",
+      "likelihood": 0.4,
+      "cvss": 9.8
+    },
+    "CVE-2021-44913": {
+      "description": "PLC denial of service via malformed protocol packet",
+      "category": "plc_firmware",
+      "likelihood": 0.35,
+      "cvss": 7.5
+    },
+    "CVE-2021-58004": {
+      "description": "Plant wireless access point reuses WPA2 group key",
+      "category": "network_device",
+      "likelihood": 0.35,
+      "cvss": 6.5
+    }
+  },
+  "default_cvss": 5.0
+}

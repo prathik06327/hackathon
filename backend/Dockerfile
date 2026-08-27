@@ -6,6 +6,11 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY app ./app
+COPY graph ./graph
+COPY data ./data
+COPY eval ./eval
+COPY parsers ./parsers
+COPY synthetic_topology.py .
 
 EXPOSE 8000
 
