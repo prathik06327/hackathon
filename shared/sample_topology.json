@@ -1,0 +1,59 @@
+{
+  "nodes": [
+    {
+      "id": "mail-server",
+      "zone": "it",
+      "services": [
+        { "name": "Exchange OWA", "port": 443, "cve": "CVE-2021-26855" }
+      ],
+      "credentials_shared_with": [],
+      "is_target": false
+    },
+    {
+      "id": "jump-host",
+      "zone": "it",
+      "services": [
+        { "name": "RDP", "port": 3389, "cve": "CVE-2019-0708" }
+      ],
+      "credentials_shared_with": ["engineering-workstation"],
+      "is_target": false
+    },
+    {
+      "id": "hmi",
+      "zone": "supervisory",
+      "services": [
+        { "name": "Web HMI", "port": 80, "cve": "CVE-2021-22681" },
+        { "name": "VNC", "port": 5900, "cve": "CVE-2019-15597" }
+      ],
+      "credentials_shared_with": [],
+      "is_target": false
+    },
+    {
+      "id": "engineering-workstation",
+      "zone": "supervisory",
+      "services": [
+        { "name": "RDP", "port": 3389, "cve": null }
+      ],
+      "credentials_shared_with": ["jump-host"],
+      "is_target": false
+    },
+    {
+      "id": "plc",
+      "zone": "control",
+      "services": [
+        { "name": "Modbus TCP", "port": 502, "cve": "CVE-2022-1161" }
+      ],
+      "credentials_shared_with": [],
+      "is_target": false
+    },
+    {
+      "id": "actuator",
+      "zone": "field",
+      "services": [
+        { "name": "4-20mA control loop", "port": null, "cve": null }
+      ],
+      "credentials_shared_with": [],
+      "is_target": true
+    }
+  ]
+}
